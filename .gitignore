@@ -1,0 +1,10 @@
+node_modules/
+work/
+__pycache__/
+*.pyc
+.env*
+*.mp4
+*.wav
+*.mp3
+*.mov
+.venv/
