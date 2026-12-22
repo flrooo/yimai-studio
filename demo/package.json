@@ -1,0 +1,11 @@
+{
+  "name": "yimai-studio-demo",
+  "private": true,
+  "version": "0.2.1",
+  "dependencies": {
+    "remotion": "4.0.532",
+    "@remotion/cli": "4.0.532",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  }
+}
