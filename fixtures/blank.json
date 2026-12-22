@@ -1,0 +1,32 @@
+{
+  "type": "documentary",
+  "title": "",
+  "question": "",
+  "callback": "",
+  "fps": 24,
+  "seconds": 0,
+  "sources": [
+    {
+      "id": "S01",
+      "note": "",
+      "locator": "",
+      "evidence": "",
+      "rights": "pending"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "visual": "",
+      "sound": "",
+      "source": "S01"
+    }
+  ],
+  "cues": [
+    [
+      0,
+      0,
+      ""
+    ]
+  ]
+}
