@@ -1,0 +1,4 @@
+interface:
+  display_name: "一脉千年 · 纪录片工作室"
+  short_description: "把地方故事从取证与分镜推进到带声样片、字幕检查和独立审片包"
+  default_prompt: "用 $yimai-studio 把现有资料整理成有出处的完整文案，再按我的制作阶段推进。"
